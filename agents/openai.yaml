@@ -1,0 +1,4 @@
+interface:
+  display_name: "Vlog Cut"
+  short_description: "把视频和音乐剪成 Vlog，支持透视播放器、鼓点卡点、双语字幕和封面"
+  default_prompt: "用 $vlog-cut 把这批视频和配乐剪成一期 Vlog。直接从实拍开始，每首歌入场时叠加随镜头移动的透视播放器，按鼓点和高潮切镜，保留现场声，少量使用转场，导出成片、封面、双语字幕和发布文案。"
